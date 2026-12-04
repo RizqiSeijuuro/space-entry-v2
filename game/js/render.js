@@ -80,11 +80,11 @@ export function drawTargetLine(ctx, camera, ship, scanManager, sites) {
   ctx.restore();
 }
 
-export function drawMinimap(ctx, canvasW, ship, sites, scanManager) {
+export function drawMinimap(ctx, canvasW, canvasH, ship, sites, scanManager) {
   const size = 150;
   const margin = 14;
   const ox = canvasW - size - margin;
-  const oy = margin;
+  const oy = canvasH - size - margin;
   const worldW = WORLD.maxX - WORLD.minX;
   const worldH = WORLD.maxY - WORLD.minY;
   const toMap = (x, y) => ({

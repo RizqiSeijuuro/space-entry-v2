@@ -119,7 +119,7 @@ function frame(now) {
   drawSites(ctx, camera, sites, scanManager, elapsed);
   particles.draw(ctx, camera);
   ship.draw(ctx, camera);
-  drawMinimap(ctx, canvas.width, ship, sites, scanManager);
+  drawMinimap(ctx, canvas.width, canvas.height, ship, sites, scanManager);
 
   requestAnimationFrame(frame);
 }

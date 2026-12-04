@@ -32,6 +32,11 @@ export class InputState {
       };
       this.startRequested = true;
     });
+    // A click on the title/end overlay (which sits on top of the canvas and intercepts the
+    // event) still counts as "start/restart" even though it never reaches the canvas listener.
+    document.addEventListener('click', () => {
+      this.startRequested = true;
+    });
   }
 
   thrustVector() {
