@@ -1,0 +1,7 @@
+/out/
+/out2/
+/outA/
+/outB/
+/freshout*/
+/node_modules/
+*.log
